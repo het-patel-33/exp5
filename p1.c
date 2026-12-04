@@ -1,4 +1,14 @@
-                                /* find out sum and average of N numbers using array */
+
+/*Name = HETKUMAR MAHESHBHAI PATEL; 
+  Class = F;
+  Division = F2;
+  Roll No = 110
+*/
+
+// this program made by het patel
+
+
+/* find out sum and average of N numbers using array */
 
 
 #include<stdio.h>
