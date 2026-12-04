@@ -1,4 +1,11 @@
 
+/*Name = HETKUMAR MAHESHBHAI PATEL; 
+  Class = F;
+  Division = F2;
+  Roll No = 110
+*/
+
+// this program made by het patel
 
 
 /* Multiplication of two 3x3 matrices */
